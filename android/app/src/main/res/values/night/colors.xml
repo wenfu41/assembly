@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 应用主题色彩 -->
+    <color name="colorPrimary">
+        <!-- 主色调 -->
+        <item name="colorPrimaryVariant">
+            <item name="colorAccent">
+            <item name="colorOnPrimary">
+            <item name="colorOnSurface">
+            <item name="colorOnBackground">
+        </item>
+    </color>
+
+    <color name="colorSecondary">
+        <!-- 辅助色调 -->
+        <item name="colorSecondaryVariant">
+            <item name="colorAccent">
+            <item name="colorOnSecondary">
+            <item name="colorOnSurface">
+            <item name="colorOnBackground">
+        </item>
+    </color>
+
+    <!-- 状态色彩 -->
+    <color name="colorControlActivated">
+        <!-- 汇编器激活时的颜色 -->
+        <item name="colorControlNormal">
+            <item name="colorControlActivated">
+            </item>
+    </color>
+</resources>
